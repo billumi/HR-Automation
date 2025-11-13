@@ -1,0 +1,5 @@
+spacy
+https://www.statology.org/applications-spacy-real-world-text-analytics-projects/
+https://www.analyticsvidhya.com/blog/2020/03/spacy-tutorial-learn-natural-language-processing/
+https://medium.com/@Harshita.Aswani/practical-applications-of-spacy-in-data-science-51bdbdd6615f
+https://www.geeksforgeeks.org/nlp/spacy-for-natural-language-processing/

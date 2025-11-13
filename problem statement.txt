@@ -1,0 +1,1 @@
+I want to create an application using AL/ML techniques that takes an English-like string such as "Grant Project Manager Role to john.doe@company and change his supervisor to Jane" and makes the appropriate updates on the underlying HR application ( Workday). Please provide real code for this using spaCy / regex

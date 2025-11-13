@@ -1,0 +1,7 @@
+Explanation:
+Loading the Model: spacy.load("en_core_web_sm") loads a small, pre-trained English model (en_core_web_sm) which includes components for tokenization, POS tagging, dependency parsing, and named entity recognition.
+Processing Text: nlp(text) processes the input string, creating a Doc object which contains all the linguistic annotations.
+Tokenization and POS Tagging: The code iterates through the doc object to access individual Token objects. It then prints the token.text (the word itself), token.pos_ (its part-of-speech tag like NOUN, VERB), and token.dep_ (its grammatical dependency).
+Named Entity Recognition: It iterates through doc.ents to find and print recognized entities (like "Apple" as an Organization, "U.K." as a Geopolitical Entity) and their ent.label_.
+Sentence Segmentation: It iterates through doc.sents to identify and print individual sentences within the text.
+Rule-based Matching: This demonstrates how to use Matcher to find specific patterns in the text. Here, it looks for the exact phrase "U.K. startup". The pattern defines the sequence of tokens to match, including their text content.
